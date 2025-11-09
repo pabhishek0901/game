@@ -1,0 +1,17 @@
+{
+    "101": {
+        "location": "Delhi - Hyderabad",
+        "seats": 2,
+        "price": 4500
+    },
+    "102": {
+        "location": "Mumbai - Chennai",
+        "seats": 5,
+        "price": 5000
+    },
+    "103": {
+        "location": "Hyderabad - Goa",
+        "seats": 5,
+        "price": 3500
+    }
+}

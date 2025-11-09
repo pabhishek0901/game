@@ -1,0 +1,133 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    body {
+      margin: 20px;
+      padding: 20px;
+      border: 2px solid rgb(196, 192, 192);
+      border-radius: 5px;
+    }
+
+    h1 {
+      text-align: center;
+    }
+
+    .sep {
+      padding-top: 15px;
+      padding-bottom: 15px;
+    }
+
+    #details {
+      background-color: rgb(213, 210, 210);
+      padding: 10px;
+      margin: 20px;
+      box-shadow: 0 0 18px;
+    }
+
+    .btn {
+      background-color: rgb(131, 226, 247);
+      border: none;
+      padding: 7px;
+      border-radius: 20px;
+      font-weight: bolder;
+      cursor: pointer;
+    }
+
+    .btn-1 {
+      padding-top: 15px;
+    }
+
+    #result {
+      font-weight: bolder;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>Product Registraction</h1>
+  <form id="details">
+    <div class="sep">
+      <label for="text">Name:</label>
+      <input type="text" id="name" placeholder="name">
+    </div>
+    <div class="sep">
+      <label for="email">Email:</label>
+      <input type="email" id="email" placeholder="email">
+    </div>
+    <div class="sep">
+      <label for="number">Phone_No:</label>
+      <input type="number" id="numb">
+    </div>
+    <div class="sep">
+      <p style="color: red;"><strong>Payment Mode</strong></p>
+      @ phone_pay<input name="tex" type="radio" id="v"><br>
+      @ g_pay<input name="tex" type="radio" id="v"><br>
+      @ paytm<input name="tex" type="radio" id="v">
+    </div>
+    <div class="btn-1">
+      <button class="btn" type="button" onclick="reply()">Submit</button>
+    </div>
+    <p id="result"></p>
+  </form>
+  <script>
+    function reply() {
+      let name = document.getElementById('name').value
+      let email = document.getElementById('email').value
+      let numb = document.getElementById('numb').value
+      let pay = document.getElementById('v').value
+      let data = document.getElementById('result')
+      if (name == '' || email == '' || numb == '' || pay=="") {
+        data.textContent = "All feilds are not filled";
+        data.style.color = "red";
+      }
+      else {
+        data.textContent = 'Your Registration is successfully completed..';
+        data.style.color = "green";
+      }
+    }
+  </script>
+</body>
+
+</html> -->
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- <!DOCTYPE html>
+<html>
+<body>
+<form id="myForm">
+  Name: <input type="text" id="name"><br><br>
+  Email: <input type="text" id="email"><br><br>
+  Password: <input type="password" id="pass"><br><br>
+  <button type="button" onclick="validateForm()">Submit</button>
+</form>
+
+<script>
+function validateForm() {
+  let name = document.getElementById("name").value;
+  let email = document.getElementById("email").value;
+  let pass = document.getElementById("pass").value;
+
+  if (name === "" || email === "" || pass === "") {
+    alert("⚠️ Please fill all fields!");
+  } else {
+    alert("✅ All fields are filled!");
+  }
+}
+</script>
+</body>
+</html> -->

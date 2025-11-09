@@ -1,0 +1,14 @@
+{
+    "ram": {
+        "phone": 123456,
+        "email": "ram@123"
+    },
+    "rani": {
+        "phone": 987456,
+        "email": "rani@456"
+    },
+    "sam": {
+        "phone": 89723,
+        "email": "sjksf"
+    }
+}
